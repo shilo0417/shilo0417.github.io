@@ -2,7 +2,7 @@
       "relation": ["delegate_permission/common.handle_all_urls"],
       "target": {
         "namespace": "android_app",
-        "package_name": "io.github.shilo0417.twa",
+        "package_name": "io.github.shilo0417.damda",
         "sha256_cert_fingerprints": ["43:44:95:8E:8E:47:6C:06:B5:7C:DA:37:2E:DD:18:49:44:86:64:72:45:5D:F3:58:80:7D:C8:1B:7E:21:10:45"]
       }
     }]
